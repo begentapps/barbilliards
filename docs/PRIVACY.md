@@ -1,6 +1,6 @@
 # Bar Billiards: Privacy Policy
 
-*Last updated: 26 November 2026*
+*Last updated: 10 December 2026*
 
 **Bar Billiards is free, with occasional ads between games, and a one-off purchase removes them.**
 **The game itself collects nothing about you. The ads are provided by Google AdMob, which collects some device data to show and measure ads, as explained below. If you buy "Remove ads", no ads are requested at all.**
@@ -30,14 +30,15 @@ The ads come from **Google AdMob**. When the game asks for an ad, Google's ad so
 - your device's **IP address**, which may be used to estimate your general location;
 - **interactions with ads**, such as app launches, taps and video views;
 - **diagnostic information**, such as app launch time and how the ad software is performing;
-- **device identifiers**: Android's advertising ID and app set ID.
+- **device identifiers**: on Android, the advertising ID and app set ID; on iPhone and iPad, the identifier for vendors, and the advertising identifier only if you allow tracking.
 
 Google uses this for advertising, analytics and fraud prevention. It is encrypted in transit. How Google uses it is set out in [Google's Privacy Policy](https://policies.google.com/privacy) and on [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
 
 **Your choices:**
 
 - **In the EU, UK, Switzerland and places with similar laws**, Google asks for your consent before the first ad, and you can choose not to consent. You can change your choice at any time in the game: **Menu → Remove ads → Ad privacy choices**.
-- **Advertising ID:** you can reset or delete it in your device's settings (on Android: **Settings → Privacy → Ads**).
+- **Tracking on iPhone and iPad:** the game asks before ads may use your device's advertising identifier to track you across other companies' apps and websites. If you choose **Ask App Not to Track**, it isn't shared. You can change this any time in **Settings → Privacy & Security → Tracking**.
+- **Advertising ID on Android:** you can reset or delete it in your device's settings (**Settings → Privacy → Ads**).
 - **Ads suitable for all**: the game asks Google only for ads rated suitable for general audiences with parental guidance.
 - **Remove ads:** after the one-off purchase, the game never requests an ad again.
 
@@ -71,7 +72,7 @@ The game is not directed at children under 13, and the ads aren't targeted at ch
 ## App store privacy labels
 
 - **Google Play Data safety:** Location (approximate), App activity, App info and performance, and Device or other IDs are collected and shared, for advertising, analytics and fraud prevention, by Google's ad software. Encrypted in transit.
-- **Apple App Store privacy label:** to be completed for the iPhone version.
+- **Apple App Store privacy label:** collected by Google's ad software, linked to you, and used for third-party advertising, analytics and app functionality: Coarse location, Device ID, Product interaction and Advertising data (all of which may also be used to track you), and Crash data, Performance data and Other diagnostic data (not used to track you).
 
 ## Changes to this policy
 
