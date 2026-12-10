@@ -36,7 +36,7 @@ This game recreates a full-size pub table in 3D, with real ball physics, the off
 
 ## Where to play
 
-Coming soon to **Android** phones and tablets on Google Play. **iPhone and iPad** are to follow.
+On the **App Store** for **iPhone and iPad**: [get Bar Billiards](https://apps.apple.com/app/id6841957757). Coming soon to **Android** phones and tablets on Google Play.
 
 The game is free. Your first three games have no ads. After that, a short ad may appear between games (never during one), at most every five minutes. **Remove ads** is a one-off purchase that switches them off for good. See the [privacy policy](PRIVACY.md) for what Google's ads collect; the game itself collects nothing.
 
@@ -45,6 +45,7 @@ The game is free. Your first three games have no ads. After that, a short ad may
 - [How to play](how-to-play.md): the controls and the rules
 - [Game options](game-options.md): modes, game length, customisation, the aim guide and high scores
 - [Screenshots](screenshots.md)
+- [Versions](versions.md): what's new in each version
 - [Privacy policy](PRIVACY.md)
 
 Also known as pub billiards, bagatelle, skittles billiards and mushrooms. If you like pool, snooker or billiards, give the pub's best-kept secret a try.

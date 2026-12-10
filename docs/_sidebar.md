@@ -2,4 +2,5 @@
 - [How to play](how-to-play.md)
 - [Game options](game-options.md)
 - [Screenshots and video](screenshots.md)
+- [Versions](versions.md)
 - [Privacy policy](PRIVACY.md)
